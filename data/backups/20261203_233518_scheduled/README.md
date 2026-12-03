@@ -1,6 +1,6 @@
 # 🔒 Feuerwehr Hamberg - Data Backup
 
-**Backup created:** 2026-11-24 23:33:37 UTC  
+**Backup created:** 2026-12-03 23:35:18 UTC  
 **Backup type:** scheduled  
 **Triggered by:** schedule  
 
@@ -12,7 +12,7 @@
 
 ## 📁 Directory Structure
 ```
-data/backups/20261124_233337_scheduled/
+data/backups/20261203_233518_scheduled/
 ├── members/          # Member JSON files
 ├── exports/          # Generated exports
 
