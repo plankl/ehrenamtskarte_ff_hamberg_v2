@@ -1,16 +1,16 @@
 {
-  "report_date": "2026-12-06T03:10:34Z",
+  "report_date": "2026-12-06T23:33:55Z",
   "system_health": {
     "member_count": 1,
     "export_count": 4,
     "data_size": "2.4M",
-    "latest_activity": "Total: 18690560   Free: 17654513",
+    "latest_activity": "Total: 18690560   Free: 17654508",
     "structure_issues": 0,
     "invalid_json_files": 0
   },
   "backup_status": {
     "backup_created": true,
-    "backup_path": "data/backups/20261206_031034_scheduled",
+    "backup_path": "data/backups/20261206_233355_scheduled",
     "backup_type": "scheduled"
   },
   "recommendations": 
